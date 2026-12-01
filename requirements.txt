@@ -1,0 +1,8 @@
+pandas>=1.5
+streamlit>=1.30
+networkx>=3.0
+# Optional extras — the core runs without any of these:
+# yfinance>=0.2        # alternative price source
+# anthropic            # or set ANTHROPIC_API_KEY and use the built-in urllib hook
+# pytesseract, Pillow  # receipt OCR for Project 2
+# finbert / torch are intentionally NOT included (heavy); see NOTES.md

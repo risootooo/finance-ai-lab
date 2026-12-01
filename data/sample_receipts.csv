@@ -1,0 +1,9 @@
+item,category,monthly_spend,price_change_pct
+Milk 1L x 12,Food at home,720.0,6.5
+Rice 5kg,Food at home,650.0,4.2
+Eggs x 30,Food at home,240.0,11.0
+Cooking oil 1L,Food at home,180.0,-2.0
+Rent,Shelter,15000.0,5.0
+Electricity,Energy,1400.0,3.1
+Petrol / transport,Energy,3000.0,1.5
+Eating out,Food away,2500.0,8.4
